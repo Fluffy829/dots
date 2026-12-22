@@ -1,0 +1,7 @@
+[Unit]
+Description=Run foot-theme at the top of every hour
+[Timer]
+OnCalendar=hourly
+Persistent=true
+[Install]
+WantedBy=timers.target
