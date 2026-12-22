@@ -3,7 +3,9 @@ set -euo pipefail
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 echo "Installing packages..."
-sudo pacman -S --needed --noconfirm fish starship fastfetch foot ttf-jetbrains-mono-nerd
+sudo pacman -S --needed --noconfirm fish starship fastfetch foot ttf-jetbrains-mono-nerd git-lfs
+
+git lfs pull
 
 echo "Creating directories..."
 mkdir -p ~/.config/{hypr,quickshell,fish,starship,foot/themes,fastfetch,systemd/user} ~/.local/bin
